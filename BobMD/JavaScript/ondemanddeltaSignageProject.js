@@ -17,7 +17,7 @@ BDF.SignageProject.openOnDemandDelta = function (selectedControl) {
         target: 2,      // 2 = dialog
         position: 1,    // 1 = centered
         width: { value: 650, unit: "px" },
-        height: { value: 500, unit: "px" },
+        height: { value: 360, unit: "px" }, // Sized to fit the On Demand Delta custom page.
         title: "On Demand Delta"
     };
 
